@@ -75,5 +75,5 @@ If the code can't be used, the page says why, for example "That code has already
 
 - [AI Plans](ai-plans.md) - What each plan includes and how the weekly allowance works
 - [Managing Your AI Plan](managing-your-ai-plan.md) - Change your plan or card, cancel, or resume
-- [The AI Tab](ai-tab.md) - Chat with an AI that builds, changes and explains your design
+- [The AI Tab](ai-tab.md) - Chat with Karl, the AI that builds, changes and explains your design
 - [Signing In](../workspace/account.md) - Your MatterHackers account

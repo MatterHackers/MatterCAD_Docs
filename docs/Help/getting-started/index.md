@@ -35,7 +35,7 @@ On a Mac, press ⌘ (Command) wherever these pages say Ctrl.
 - [Adding Existing Objects](adding-existing-objects.md) - Bring in files from your computer or the library
 - [Editing Objects](editing-objects.md) - Move, turn and resize parts in the 3D view, and change their settings
 - [Saving and Exporting](saving-and-exporting.md) - Save your work, recover unsaved work, and export to other file formats
-- [The AI Tab](ai-tab.md) - Ask the AI to build, change or explain a design, right in the side panel
+- [The AI Tab](ai-tab.md) - Ask Karl, the AI in the side panel, to build, change or explain a design
 - [Using AI Assistants](ai-assistants.md) - Let Claude Code, Codex or Claude Desktop read and edit your designs
 - [AI Plans](ai-plans.md) - What the Free, Plus and Max plans include, and the weekly AI allowance
 - [Buying an AI Plan](buying-an-ai-plan.md) - Get a plan from the AI tab, mattercad.com or matterhackers.com

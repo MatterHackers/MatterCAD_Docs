@@ -7,7 +7,7 @@ keywords: subscription, pricing, plans, plus, max, free starter, allowance, week
 ---
 # AI Plans
 
-MatterCAD is free. A plan for MatterHackers AI adds an AI that designs with you in the [AI tab](ai-tab.md), and more room in your [Cloud Library](../library/cloud-library.md).
+MatterCAD is free. A plan for MatterHackers AI adds Karl, the AI that designs with you in the [AI tab](ai-tab.md), and more room in your [Cloud Library](../library/cloud-library.md).
 
 You need a plan only for MatterHackers AI. Everything else in MatterCAD works without one. If you use your own Anthropic or OpenAI API keys instead (see [Settings](../workspace/settings.md#ai-providers)), you don't need a plan, and the allowance on this page doesn't apply.
 
@@ -63,6 +63,6 @@ When you are signed in without a plan, and the chat would use MatterHackers AI, 
 
 - [Buying an AI Plan](buying-an-ai-plan.md) - Get a plan from the AI tab, mattercad.com or matterhackers.com
 - [Managing Your AI Plan](managing-your-ai-plan.md) - Change your plan or card, cancel, or resume
-- [The AI Tab](ai-tab.md) - Chat with an AI that builds, changes and explains your design
+- [The AI Tab](ai-tab.md) - Chat with Karl, the AI that builds, changes and explains your design
 - [Signing In](../workspace/account.md) - Your MatterHackers account
 - [Settings](../workspace/settings.md#ai-providers) - Your own API keys and the AI connection

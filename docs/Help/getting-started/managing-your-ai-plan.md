@@ -103,5 +103,5 @@ While a change goes through, the page says "We're confirming your change…". Wa
 
 - [AI Plans](ai-plans.md) - What each plan includes and how the weekly allowance works
 - [Buying an AI Plan](buying-an-ai-plan.md) - Get a plan, and use a code
-- [The AI Tab](ai-tab.md) - Chat with an AI that builds, changes and explains your design
+- [The AI Tab](ai-tab.md) - Chat with Karl, the AI that builds, changes and explains your design
 - [Signing In](../workspace/account.md) - Your MatterHackers account
