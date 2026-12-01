@@ -17,9 +17,9 @@ The top hemisphere of a sphere -- a dome shape. Useful for creating domed tops, 
 ## Parameters
 
 - **Diameter** - The width across the base of the dome (default: 20mm)
+- **Grow From** - A grid of nine dots shown right beneath **Diameter** only while it is a formula (starts with `=`): click the side or corner that stays where it is when the formula changes the size (**Center**, the middle dot, is the default; the back is the top row). A diameter typed as a number grows from the middle. The dome always keeps its bottom where it is, so it grows upward. The sides are the part's own, so a turned part grows along its own sides. See [Where a Shape Sits](index.md#where-a-shape-sits)
 - **Longitude Sides** - Number of segments around the perimeter (default: 40)
 - **Latitude Sides** - Number of segments from base to top (default: 10). More = smoother dome
-- **Grow From** - Which side of the part stays where it is when you change its size: **Center** (the default) grows it the same amount on every side, **Front Left** keeps its front and left sides in place so it grows toward the back and right, and **Back Right** keeps its back and right sides in place so it grows toward the front and left. The sides are the part's own, so a part you have turned grows along its own sides. The bottom always stays where it is. It applies when **Diameter** changes, whether you type it or a formula changes it; other settings don't use it. It is the last row in the panel
 
 ## Tips
 

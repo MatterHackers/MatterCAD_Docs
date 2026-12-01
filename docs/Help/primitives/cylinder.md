@@ -18,8 +18,8 @@ A round column shape with configurable diameter, height, and number of sides. Th
 
 - **Diameter** - The width from one side to the opposite side, in mm (default 20)
 - **Height** - How tall the cylinder is, in mm (default 20)
+- **Grow From** - A grid of nine dots shown right beneath **Diameter** only while it is a formula (starts with `=`): click the side or corner that stays where it is when the formula changes the size (**Center**, the middle dot, is the default; the back is the top row). A diameter typed as a number grows from the middle. If Advanced makes **Diameter Top** the wider one, the grid moves beneath Diameter Top. **Height** gets **Grow Height From** (**Bottom**, the default, **Center** or **Top**) the same way. The sides are the part's own, so a turned part grows along its own sides. See [Where a Shape Sits](index.md#where-a-shape-sits)
 - **Sides** - Number of segments around the perimeter (default 40; 3 to 360). Lower values create polygonal shapes (e.g., 6 for a hexagon)
-- **Grow From** - Which side of the part stays where it is when you change its size: **Center** (the default) grows it the same amount on every side, **Front Left** keeps its front and left sides in place so it grows toward the back and right, and **Back Right** keeps its back and right sides in place so it grows toward the front and left. The sides are the part's own, so a part you have turned grows along its own sides. The bottom always stays where it is, so a taller part grows upward. It applies when **Diameter** or **Diameter Top** changes, whether you type it or a formula changes it; other settings don't use it. It is the last row in the panel, below the Advanced rows, and shows whether Advanced is on or off
 - **Advanced** - Off by default. Turn it on for the options below
 
 ### Advanced Parameters

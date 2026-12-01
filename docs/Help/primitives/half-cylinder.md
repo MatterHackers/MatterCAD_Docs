@@ -18,8 +18,8 @@ A solid cylinder cut in half lengthwise: a flat bottom with a round top, lying a
 
 - **Width** - The size across the flat bottom (X), which is also the diameter of the curve, in mm (default 20)
 - **Depth** - The length along Y, in mm (default 20)
+- **Grow Width From**, **Grow Depth From** - Shown right beneath **Width** or **Depth** only while that size is a formula (starts with `=`): which side stays where it is when the formula changes the size. Width: **Left**, **Center** (default) or **Right**; Depth: **Front**, **Center** (default) or **Back**. A size typed as a number grows from its middle, and the bottom always stays where it is. The sides are the part's own, so a turned part grows along its own sides. See [Where a Shape Sits](index.md#where-a-shape-sits)
 - **Sides** - Number of segments around the curved surface (default 20; 3 to 180)
-- **Grow From** - Which side of the part stays where it is when you change its size: **Center** (the default) grows it the same amount on every side, **Front Left** keeps its front and left sides in place so it grows toward the back and right, and **Back Right** keeps its back and right sides in place so it grows toward the front and left. The sides are the part's own, so a part you have turned grows along its own sides. The bottom always stays where it is. It applies when **Width** or **Depth** changes, whether you type it or a formula changes it; other settings don't use it. It is the last row in the panel
 
 ## Tips
 

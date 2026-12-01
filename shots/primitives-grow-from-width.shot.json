@@ -1,0 +1,25 @@
+{
+  "scene": "primitives-grow-from-width.mcx",
+  "kind": "part-panel",
+  "style": "part-card",
+  "camera": {
+    "start": "fit-selection",
+    "look_down_degrees": 32.0,
+    "turn_degrees": 30.0,
+    "fill": 0.7
+  },
+  "steps": [
+    {
+      "select": "Cube"
+    }
+  ],
+  "crop": [
+    "view-around-selection",
+    {
+      "properties-panel": {
+        "to": "Height"
+      }
+    }
+  ],
+  "alt": "A Cube whose Width is the formula =20+10, with Grow Width From right beneath it: Left, Center and Right"
+}

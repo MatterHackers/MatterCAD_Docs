@@ -1,0 +1,25 @@
+{
+  "scene": "primitives-grow-from-diameter.mcx",
+  "kind": "part-panel",
+  "style": "part-card",
+  "camera": {
+    "start": "fit-selection",
+    "look_down_degrees": 32.0,
+    "turn_degrees": 30.0,
+    "fill": 0.7
+  },
+  "steps": [
+    {
+      "select": "Cylinder"
+    }
+  ],
+  "crop": [
+    "view-around-selection",
+    {
+      "properties-panel": {
+        "to": "Height"
+      }
+    }
+  ],
+  "alt": "A Cylinder whose Diameter is the formula =20+10, with the Grow From grid of nine dots right beneath it"
+}

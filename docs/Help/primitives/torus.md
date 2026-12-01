@@ -18,8 +18,8 @@ A donut-shaped ring with independent control over the overall size and the thick
 
 - **Outer Diameter** - The overall width across the torus, in mm (default 20)
 - **Inner Diameter** - The width of the hole in the center, in mm (default 10)
+- **Grow From** - A grid of nine dots shown right beneath **Outer Diameter** only while it is a formula (starts with `=`): click the side or corner that stays where it is when the formula changes the size (**Center**, the middle dot, is the default; the back is the top row). An outer diameter typed as a number grows from the middle. **Inner Diameter** has none, and the torus always keeps its bottom where it is. The sides are the part's own, so a turned part grows along its own sides. See [Where a Shape Sits](index.md#where-a-shape-sits)
 - **Sides** - Number of segments around the main ring (default 40; 3 to 360). Without Advanced, the cross-section gets half as many sides (at least 3)
-- **Grow From** - Which side of the part stays where it is when you change its size: **Center** (the default) grows it the same amount on every side, **Front Left** keeps its front and left sides in place so it grows toward the back and right, and **Back Right** keeps its back and right sides in place so it grows toward the front and left. The sides are the part's own, so a part you have turned grows along its own sides. The bottom always stays where it is. It applies when **Outer Diameter** or **Inner Diameter** changes, whether you type it or a formula changes it; other settings don't use it. It is the last row in the panel, below the Advanced rows, and shows whether Advanced is on or off
 - **Advanced** - Off by default. Turn it on for the options below
 
 ### Advanced Parameters

@@ -39,7 +39,34 @@ In the order the 3D Primitives folder lists them:
 
 A new shape stands on the bed: its bottom is at Z 0. A [Translate](../operations/transform/translate.md) moves the whole shape by its **Translation**, so for a shape centered at X 0, Y 0, the Translation's X and Y say where the shape's center goes and its Z says how high its bottom sits.
 
-When you change a shape's size, its bottom stays where it is and, by default, its center stays put in X and Y. On the Cube, Hole, Pyramid, Wedge, Half Wedge, Cylinder, Cone, Half Cylinder, Torus, Tube, Sphere and Half Sphere, the **Grow From** setting (the last row in the panel) can keep the shape's front-left or back-right sides in place instead.
+When you type a new number for a shape's size, it grows the same amount on each side, so its middle stays where it is, and a new height keeps its bottom where it is, so a taller part grows upward.
+
+### Choosing Which Side Stays Put
+
+A size you give a formula (a value that starts with `=`, such as `=20+10` or `=case_width` from a [Variable Sheet](../workspace/variable-sheet.md)) can keep one side in place instead. While a size holds a formula, a choice shows right beneath it in the Properties panel:
+
+- **Grow Width From**, beneath **Width**: **Left**, **Center** or **Right**
+- **Grow Depth From**, beneath **Depth**: **Front**, **Center** or **Back**
+- **Grow Height From**, beneath **Height**: **Bottom**, **Center** or **Top**
+
+Pick the side that must not move. **Left** keeps the left side where it is, so the part grows to the right; **Bottom** keeps it standing on the same floor. **Center** grows it the same amount both ways. Width and depth start at **Center**, height at **Bottom**.
+
+<!-- AUTO_IMAGE: type=shot id=primitives-grow-from-width -->
+![A Cube whose Width is the formula =20+10, with Grow Width From right beneath it: Left, Center and Right](https://matterhackers.github.io/MatterCAD_Docs/assets/primitives-grow-from-width.png)
+
+A diameter grows a round shape in width and depth at once, so beneath a **Diameter** (or a Tube's or Torus's **Outer Diameter**) that holds a formula is one **Grow From** grid of nine dots instead, seen from above with the back on the top row. Click the side or corner that must stay put; rest the pointer on a dot to see its name, such as **Back Left**. The middle dot is **Center**.
+
+<!-- AUTO_IMAGE: type=shot id=primitives-grow-from-diameter -->
+![A Cylinder whose Diameter is the formula =20+10, with the Grow From grid of nine dots right beneath it](https://matterhackers.github.io/MatterCAD_Docs/assets/primitives-grow-from-diameter.png)
+
+Good to know:
+
+- A size typed as a plain number shows no choice and always grows from its middle (a height from its bottom). Your choice is kept: type a formula into that size again and it comes back.
+- The sides are the part's own, so a part you have turned grows along its own sides.
+- A size that doesn't move the part's outside has no choice: a Tube's or Torus's **Inner Diameter**, and the narrower of a Cylinder's **Diameter** and **Diameter Top**.
+- In a [node graph](../workspace/node-graphs.md), a shape's size wired to another node counts as a formula: its node card shows that size's Grow From rows, each with its own socket, only while the size is wired.
+
+This is how a part pressed against a wall stays against it when a formula makes it bigger: keep the side that touches the wall.
 
 ## Other Shapes
 

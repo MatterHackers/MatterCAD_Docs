@@ -19,8 +19,8 @@ A hollow cylinder with its own inner and outer diameters and a height: a pipe, w
 - **Outer Diameter** - The outside width of the tube, in mm (default 20)
 - **Inner Diameter** - The width of the hole through the middle, in mm (default 15). It always stays a little smaller than the Outer Diameter
 - **Height** - How tall the tube is, in mm (default 5)
+- **Grow From** - A grid of nine dots shown right beneath **Outer Diameter** only while it is a formula (starts with `=`): click the side or corner that stays where it is when the formula changes the size (**Center**, the middle dot, is the default; the back is the top row). An outer diameter typed as a number grows from the middle. **Inner Diameter** has none. **Height** gets **Grow Height From** (**Bottom**, the default, **Center** or **Top**) the same way. The sides are the part's own, so a turned part grows along its own sides. See [Where a Shape Sits](index.md#where-a-shape-sits)
 - **Sides** - Number of segments around the perimeter (default 40; 3 to 360)
-- **Grow From** - Which side of the part stays where it is when you change its size: **Center** (the default) grows it the same amount on every side, **Front Left** keeps its front and left sides in place so it grows toward the back and right, and **Back Right** keeps its back and right sides in place so it grows toward the front and left. The sides are the part's own, so a part you have turned grows along its own sides. The bottom always stays where it is, so a taller part grows upward. It applies when **Outer Diameter** or **Inner Diameter** changes, whether you type it or a formula changes it; other settings don't use it. It is the last row in the panel, below the Advanced rows, and shows whether Advanced is on or off
 - **Advanced** - Off by default. Turn it on for the options below
 
 ### Advanced Parameters
