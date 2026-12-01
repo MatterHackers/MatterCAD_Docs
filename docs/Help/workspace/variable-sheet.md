@@ -112,7 +112,7 @@ An expression can also read a value straight off another object rather than out 
 
 ### When a Size Changes
 
-When a shape's size changes - from a sheet or by typing a new value - it keeps its **bottom** where it was and stays **centered** in X and Y. A taller cube grows upward from the same floor; a wider one grows out evenly on both sides.
+When a shape's size changes - from a sheet or by typing a new value - it keeps its **bottom** where it was and stays **centered** in X and Y, unless you pick a side to keep beneath that size (see the tip below). A taller cube grows upward from the same floor; a wider one grows out evenly on both sides.
 
 **Tip:** a size that holds a formula, such as `=case_width`, shows a choice right beneath it in the Properties panel: **Grow Width From** (**Left**, **Center** or **Right**), **Grow Depth From** (**Front**, **Center** or **Back**) or **Grow Height From** (**Bottom**, **Center** or **Top**), and a nine-dot **Grow From** grid beneath a diameter. Pick the side that must stay put, so a part pressed against another stays against it as the sheet changes. The sides are the part's own, so this holds for a part you have turned. See [Primitives](../primitives/index.md#where-a-shape-sits).
 

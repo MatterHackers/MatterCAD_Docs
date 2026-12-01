@@ -64,7 +64,7 @@ Good to know:
 - A size typed as a plain number shows no choice and always grows from its middle (a height from its bottom). Your choice is kept: type a formula into that size again and it comes back.
 - The sides are the part's own, so a part you have turned grows along its own sides.
 - A size that doesn't move the part's outside has no choice: a Tube's or Torus's **Inner Diameter**, and the narrower of a Cylinder's **Diameter** and **Diameter Top**.
-- In a [node graph](../workspace/node-graphs.md), a shape's size wired to another node counts as a formula: its node card shows that size's Grow From rows, each with its own socket, only while the size is wired.
+- In a [node graph](../workspace/node-graphs.md), a size wired from another node counts as a formula. A shape's node card shows a size's Grow From rows, each with its own socket, while that size holds a formula or is wired. A Grow From row whose own socket is wired always shows.
 
 This is how a part pressed against a wall stays against it when a formula makes it bigger: keep the side that touches the wall.
 
