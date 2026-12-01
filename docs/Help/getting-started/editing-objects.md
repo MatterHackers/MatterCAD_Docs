@@ -28,7 +28,7 @@ On a Mac, press ⌘ (Command) wherever this page says Ctrl.
 Drag one of the **curved-arrow handles** at the corners of the selected part. Each turns the part around one axis.
 
 - The turn snaps to whole degrees. Move the mouse out onto the ring of marks to snap to a mark, or hold Shift to snap to 45 degrees.
-- While you turn, the angle shows beside the handle. Type an angle there and press Enter to turn the part by exactly that much.
+- While you turn, the angle shows beside the handle. To turn by an exact angle, click the handle instead of dragging it, type the angle and press Enter (see [Typing a Size on a Handle](#typing-a-size-on-a-handle)).
 - For a lasting, editable rotation, use the [Rotate](../operations/transform/rotate.md) operation.
 
 ## Resizing Parts
@@ -46,16 +46,16 @@ Drag one of the **small cube handles** at the bottom corners of the selected par
 <!-- AUTO_IMAGE: type=shot id=gs-edit-type-size -->
 ![A selected Cube after a click on the small handle on its top: the Height number 20 stays up, highlighted, ready to type over](https://matterhackers.github.io/MatterCAD_Docs/assets/gs-edit-type-size.png)
 
-Rest the pointer on a handle of the selected part and its number shows beside it: the size that handle changes. Click the handle and the number stays up, so you can let go of the mouse and use the keyboard:
+Rest the pointer on a handle of the selected part and its number shows beside it: the size that handle changes. (The lift arrow's number is how high the part's bottom sits above the bed.) Click the handle and the number stays up, so you can let go of the mouse and use the keyboard:
 
-- **Type a number and press Enter** to set the size. The number stays up, so you can type another one.
-- **Press Up or Down** to make the number bigger or smaller, one step per press. Each press is one step for Undo.
-- **Hold Shift with Enter, Up or Down** to keep the part's proportions, as Shift does while you drag.
-- **Press Left or Right** to nudge the part, as when no number is up. To nudge it up or down with the arrow keys, click off the handle first.
-- **Press Escape** to cancel what you are typing. Press Escape again, or click anywhere else, to put the number away.
+- **Type a number and press Enter** to set it. The number stays up, so you can type another one.
+- **Press Up or Down** to make the number 1 bigger or 1 smaller with each press. Each press is one step for Undo.
+- **On a size handle, hold Shift with Enter, Up or Down** to keep the part's proportions, as Shift does while you drag.
+- **Press Left or Right** to nudge the part, as when no number is up. To nudge it with Up and Down again, put the number away first: press Escape, or click the part itself.
+- **Press Escape** to cancel what you are typing, and again to put the number away; the part stays selected. A click anywhere else puts the number away too.
 
 <!-- AUTO_IMAGE: type=shot id=gs-edit-corner-numbers -->
-![A selected Cube after a click on a bottom corner handle: its width and depth numbers both stay up, the highlighted one the one typing changes](https://matterhackers.github.io/MatterCAD_Docs/assets/gs-edit-corner-numbers.png)
+![A selected 30 by 20 mm block after a click on its front bottom corner handle: both numbers stay up, the width 30 mm highlighted as the one typing changes, the depth 20 mm plain](https://matterhackers.github.io/MatterCAD_Docs/assets/gs-edit-corner-numbers.png)
 
 A corner handle shows two numbers, width and depth, and both stay up. The highlighted one is the one your typing and the Up and Down keys change; click the other number to type in it instead.
 

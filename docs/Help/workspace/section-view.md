@@ -14,7 +14,7 @@ Section View cuts the design open in the 3D view so you can see inside it: the w
 - Click the view style button beside **Show Bed**, at the top right of the 3D view, and choose **Section View**, the last row of the menu. The row is checked while the view is cut open.
 - Or press **X** with the 3D view in front.
 
-To turn it off, click **Done** on the bar, press **X** again, choose **Section View** in the menu again, or press Escape. While you are dragging, while **Align to Face** waits for a click, or while a clicked handle's number is up (see [Typing a Size on a Handle](../getting-started/editing-objects.md#typing-a-size-on-a-handle)), Escape stops that first; press it again to turn Section View off.
+To turn it off, click **Done** on the bar, press **X** again, choose **Section View** in the menu again, or press Escape. While you are dragging, or while **Align to Face** waits for a click, Escape stops that first; press it again to turn Section View off. If a clicked handle's number is up (see [Typing a Size on a Handle](../getting-started/editing-objects.md#typing-a-size-on-a-handle)), the first Escape puts the number away and the next turns Section View off. If you are typing in that number, it takes three: one cancels the typing, one puts the number away, one turns Section View off.
 
 ## The First Cut
 
