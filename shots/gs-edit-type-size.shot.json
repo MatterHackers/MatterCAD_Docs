@@ -1,0 +1,25 @@
+{
+  "scene": "gs-edit-type-size.mcx",
+  "kind": "view-interaction",
+  "style": "pointer",
+  "camera": {
+    "start": "fit-selection",
+    "look_down_degrees": 20.0,
+    "turn_degrees": 30.0,
+    "fill": 0.55
+  },
+  "steps": [
+    {
+      "select": "Cube"
+    },
+    {
+      "click-control": "height"
+    }
+  ],
+  "crop": [
+    "view-around-selection"
+  ],
+  "margin": 60,
+  "cursor": "arrow",
+  "alt": "A selected Cube after a click on the small handle on its top: the Height number 20 stays up, highlighted, ready to type over"
+}

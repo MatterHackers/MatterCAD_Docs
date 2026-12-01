@@ -11,7 +11,7 @@ The **Keys** and **Mouse** tables below are the same list as **Help › Keys** a
 
 You don't have to learn the keys from this page. A menu row with a key shows it at its right, for example **Save As** in a part's right-click menu. A button with a key names it in its tooltip after the button's name, for example "Undo - Move (Ctrl+Z)", "Group (G)" or "Reset View (W)".
 
-Keys that belong to one tool are on that tool's page: the [sheet editor](sheet-editing.md), the [path editor](../2d-paths/custom-path.md), [3D Curve](../operations/path/curve-3d.md) points and text fields.
+Keys that belong to one tool are on that tool's page: the [sheet editor](sheet-editing.md), the [path editor](../2d-paths/custom-path.md), [3D Curve](../operations/path/curve-3d.md) points, text fields, and a clicked handle's number in the 3D view ([Typing a Size on a Handle](../getting-started/editing-objects.md#typing-a-size-on-a-handle)).
 
 On a Mac, Ctrl is ⌘ (Command) and Shift is ⇧.
 

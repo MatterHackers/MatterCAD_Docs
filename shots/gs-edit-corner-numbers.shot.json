@@ -1,0 +1,25 @@
+{
+  "scene": "gs-edit-corner-numbers.mcx",
+  "kind": "view-interaction",
+  "style": "pointer",
+  "camera": {
+    "start": "fit-selection",
+    "look_down_degrees": 20.0,
+    "turn_degrees": 30.0,
+    "fill": 0.55
+  },
+  "steps": [
+    {
+      "select": "Cube"
+    },
+    {
+      "click-control": "wd-corner2"
+    }
+  ],
+  "crop": [
+    "view-around-selection"
+  ],
+  "margin": 60,
+  "cursor": "arrow",
+  "alt": "A selected Cube after a click on a bottom corner handle: its width and depth numbers both stay up, the highlighted one the one typing changes"
+}
