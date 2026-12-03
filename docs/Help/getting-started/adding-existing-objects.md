@@ -69,6 +69,7 @@ The **Library** tab shows the same library at full size. Its **System File** fol
 
 - MCX is the best format for designs you want to change later: every part and setting stays editable.
 - An STL, OBJ, 3MF, AMF or STEP file comes in as a finished shape. You can move it and use operations on it, but it has no settings to change.
+- An OBJ, 3MF or glTF model that wears a picture keeps its picture as settings: select it and the Properties panel shows **Texture**, **Texture Size** (to make the picture smaller) and **Show Texture** (to hide it). See [Texture Mesh](../workspace/node-graphs.md#example-texture-mesh).
 - Each file you add becomes its own part on the bed. Use [Group](../workspace/grouping.md) to keep parts together.
 
 ## Related
