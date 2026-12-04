@@ -1,0 +1,77 @@
+---
+title: Measuring
+parent: "Workspace"
+nav_order: 26
+description: Measure your parts from the 3D view with the ruler button, without adding anything to the design.
+keywords: measure, ruler, distance, how big, size, dimensions, volume, surface area, pieces, caliper, check size
+---
+# Measuring
+
+The ruler button measures your parts right in the 3D view: where a corner is, how far apart two points are, and how big a part is. Measuring is only a way of looking. It adds nothing to your design, nothing goes into Undo, and your design isn't marked as changed.
+
+To keep a measurement in your design, where it updates as the parts change, use the [Measure Tool](measure-tool.md) instead.
+
+## Starting and Stopping
+
+- Click the **ruler** button in the row of round buttons under the cube, at the top right of the 3D view. It stays highlighted while you measure.
+- Or type "measure" in the search box and choose **Measure**.
+
+The Measure bar shows at the top of the 3D view with what to do. To stop, click **Done** on the bar, press **Escape**, or click the ruler button again. If Exploded View is on, the ruler turns it off first so you measure the parts where they really are.
+
+## Pointing and Clicking
+
+Move the pointer over a part. MatterCAD lights what a click would pick, and a small label names it:
+
+- **Corner** - a corner of a part, shown as a dot.
+- **Edge** - a point on a sharp edge, with the whole edge lit.
+- **Surface** - a point on a part's surface.
+
+Corners and edges are easy to hit: the pointer catches one a few pixels away. Hidden and locked parts are passed over.
+
+Dragging still turns the view, so you can turn the part to reach the far side between clicks. Clicking empty space clears the measurement and leaves the Measure bar open.
+
+On a touch screen, tap where you want to measure.
+
+## Point to Point
+
+1. Click the first point. A panel beside it shows its **X**, **Y** and **Z**. Z is its height above the bed.
+2. Click the second point. A line is drawn between the two, and the panel shows the **Distance** between them.
+3. The distance is also split into how far it goes along **X**, **Y** and **Z**. Each part is drawn as its own line in the colour of that axis (the same colours as the bed's grid), with its length on it. A part of no length is left out: two corners side by side along X read only the X length.
+
+A third click starts a new measurement from that point.
+
+## What a Part Reads
+
+When your first click lands on a part, the panel also shows the whole part's numbers:
+
+| Row | What it is |
+|-----|------------|
+| **Size** | The part's width, depth and height (along X, Y and Z), for example "40 x 30 x 25 mm" |
+| **Volume** | How much space the part takes, for example "30 cm³" |
+| **Surface area** | The area of all of the part's outside, for example "5900 mm²" |
+| **1 piece**, **2 pieces**, ... | How many separate pieces the part is |
+
+The part measured is the one a click there would select: clicking a part inside a group measures the whole group.
+
+The size shows at once. A big part's volume, area and pieces can take a moment, and the panel says "Measuring the part..." until they arrive. You can keep working meanwhile; clicking a second point or closing the bar stops it.
+
+The numbers are in the design's units. A millimetre design gives volume in cm³ (1 cm³ is 1000 mm³) and area in mm². An inch design gives in³ and in².
+
+These are the same numbers the AI reads when it measures a part, so you and the AI see one answer.
+
+### Notes Under the Numbers
+
+- **"Its pieces don't touch each other."** The part is more than one piece, for example "2 pieces". Check that this is what you meant: parts in a group that don't touch stay separate pieces when you export them.
+- **"This part is only holes: these are the holes' numbers."** A part made only of holes has nothing solid of its own. Its numbers are the size of the holes, as if they were solid.
+- **"This part has gaps in its surface, so it has no volume."** The part's surface isn't closed, so it has no inside to measure. Its size and surface area still show.
+- **"This part has no solid to measure."** An empty group, or a Variable Sheet, has no shape, so no numbers are shown.
+
+## Copying a Number
+
+Click any number in the panel to copy it. The panel says "Copied" with the number, and you can paste it into a field, a note or a message. Clicking a number doesn't pick a point.
+
+## Related
+
+- [Measure Tool](measure-tool.md) - Keep a measurement in your design
+- [Camera Controls](camera-controls.md) - The cube and the buttons around it, view styles and units
+- [Section View](section-view.md) - Cut the design open to see inside

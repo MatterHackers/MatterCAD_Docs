@@ -31,6 +31,7 @@ Learn your way around the MatterCAD window, use keyboard shortcuts, and manage y
 - [Variable Sheet](variable-sheet.md) - Store shared values and formulas for parametric designs
 - [Editing a Variable Sheet](sheet-editing.md) - Rows and columns, column widths, cell formats and CSV
 - [Construction Planes](construction-planes.md) - Place flat work anywhere in space with an origin, a normal and an X direction
+- [Measuring](measuring.md) - Measure points, distances and a part's size, volume and area with the ruler button
 - [Measure Tool](measure-tool.md) - Measure distances between points in your design
 - [Description](description.md) - Place a Markdown note in the scene
 - [Design Notes](design-notes.md) - Keep a short brief with the design, read first by you and AI assistants
