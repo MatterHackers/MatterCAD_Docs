@@ -3,7 +3,7 @@ title: Measuring
 parent: "Workspace"
 nav_order: 26
 description: Measure your parts from the 3D view with the ruler button, without adding anything to the design.
-keywords: measure, ruler, distance, how big, size, dimensions, volume, surface area, pieces, caliper, check size
+keywords: measure, ruler, distance, how big, size, dimensions, volume, surface area, pieces, caliper
 ---
 # Measuring
 
