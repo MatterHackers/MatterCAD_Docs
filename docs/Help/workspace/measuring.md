@@ -65,9 +65,9 @@ These are the same numbers the AI reads when it measures a part, so you and the 
 
 - **"Its pieces don't touch each other."** The part is more than one piece, for example "2 pieces". Check that this is what you meant: parts in a group that don't touch stay separate pieces when you export them.
 - **"This part is only holes: these are the holes' numbers."** A part made only of holes has nothing solid of its own. Its numbers are the size of the holes, as if they were solid.
-- **"This part has gaps in its surface, so it has no volume."** The part's surface isn't closed, so it has no inside to measure. Its size and surface area still show. To close the gaps, select the part and click [Repair](../operations/mesh/repair.md) in the Mesh group of the toolbar, then click the part again.
+- **"This part has gaps in its surface, so it has no volume."** The part's surface isn't closed, so it has no inside to measure. Its size and surface area still show. To close the gaps, click **Done** (while measuring, a click measures rather than selects), select the part, then click [Repair](../operations/mesh/repair.md) in the Mesh group of the toolbar. Then measure it again.
 - **"This part has no solid to measure."** An empty group, or a Variable Sheet, has no shape, so no numbers are shown.
-- **"This part couldn't be measured."** MatterCAD couldn't combine the part's shapes to measure them, usually because one of them is broken. Select it, click [Repair](../operations/mesh/repair.md) in the Mesh group of the toolbar, then click it again.
+- **"This part couldn't be measured."** MatterCAD couldn't combine the part's shapes to measure them, usually because one of them is broken. Click **Done**, select the part, click [Repair](../operations/mesh/repair.md) in the Mesh group of the toolbar, then measure it again.
 
 ## Copying a Number
 
