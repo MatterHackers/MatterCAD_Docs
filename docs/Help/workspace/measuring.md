@@ -3,7 +3,7 @@ title: Measuring
 parent: "Workspace"
 nav_order: 26
 description: Measure your parts from the 3D view with the ruler button, without adding anything to the design.
-keywords: measure, ruler, distance, how big, size, dimensions, volume, surface area, pieces, caliper
+keywords: measure, ruler, distance, how big, size, dimensions, volume, caliper, gap, touching
 ---
 # Measuring
 
@@ -68,6 +68,26 @@ These are the same numbers the AI reads when it measures a part, so you and the 
 - **"This part has gaps in its surface, so it has no volume."** The part's surface isn't closed, so it has no inside to measure. Its size and surface area still show. To close the gaps, click **Done** (while measuring, a click measures rather than selects), select the part, then click [Repair](../operations/mesh/repair.md) in the Mesh group of the toolbar. Then measure it again.
 - **"This part has no solid to measure."** An empty group, or a Variable Sheet, has no shape, so no numbers are shown.
 - **"This part couldn't be measured."** MatterCAD couldn't combine the part's shapes to measure them, usually because one of them is broken. Click **Done**, select the part, click [Repair](../operations/mesh/repair.md) in the Mesh group of the toolbar, then measure it again.
+
+## Between Two Parts
+
+When your two clicks land on two different parts, the panel also says how those parts sit against each other:
+
+- **Gap** - the shortest distance between the two parts, for example "Gap 5 mm".
+- **Touching** - the parts meet without going into each other, like a part resting on another.
+- **Overlapping** - the parts share space: part of one is inside the other. A note says when one part is wholly inside the other.
+
+The view marks the closest place on each part with a dot, with a line between them. This is a quick way to check a part you dropped onto another: **Touching** means it sits on top, **Overlapping** means it sank in.
+
+The gap is measured between the parts' surfaces, with holes cut, so it does not depend on where you clicked. It follows the design the same way a part's numbers do, and it is the same answer the AI gets when it measures two parts.
+
+The two parts are the ones your clicks would select. Two clicks on two parts inside the same group measure between those two parts, so you can check that a grouped lid sits on its base; the first click's panel still shows the whole group. Two clicks on the same part, or on a part made by Combine, Subtract or another operation, measure one part, so only the distance between the points shows.
+
+### Notes Under the Gap
+
+- **"One of these parts is only holes: this is where its holes are."** A part made only of holes is measured as if its holes were solid, so the gap is to where the holes are.
+- **"One of these parts has no solid to measure a gap to."** An empty group, or a Variable Sheet, has no shape, so there is no gap to show.
+- **"The gap between these parts couldn't be measured."** MatterCAD couldn't combine one of the parts' shapes, usually because one is broken. Click **Done**, select each part, click [Repair](../operations/mesh/repair.md) in the Mesh group of the toolbar, then measure again.
 
 ## Copying a Number
 
