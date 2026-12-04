@@ -48,12 +48,14 @@ When your first click lands on a part, the panel also shows the whole part's num
 |-----|------------|
 | **Size** | The part's width, depth and height (along X, Y and Z), for example "40 x 30 x 25 mm" |
 | **Volume** | How much space the part takes, for example "30 cm³" |
-| **Surface area** | The area of all of the part's outside, for example "5900 mm²" |
+| **Surface area** | The area of all of the part's surface, for example "5900 mm²". This includes the walls of any hollow inside it |
 | **1 piece**, **2 pieces**, ... | How many separate pieces the part is |
 
-The part measured is the one a click there would select: clicking a part inside a group measures the whole group.
+The part measured is the one a click there would select: clicking a part inside a group measures the whole group. With several parts selected together, clicking one of them measures just that one.
 
-The size shows at once. A big part's volume, area and pieces can take a moment, and the panel says "Measuring the part..." until they arrive. You can keep working meanwhile; clicking a second point or closing the bar stops it.
+The size shows at once. A big part's volume, area and pieces can take a moment, and the panel says "Measuring the part..." until they arrive. In the desktop app you can keep working meanwhile. In the browser, a part with many holes can make the page pause until it is measured. Clicking a second point or closing the bar stops the measuring.
+
+The numbers follow the design. If the part changes after you click it (Undo, a new size in Properties, an edit by the AI), it is measured again. If it is deleted, its numbers go away and the point you clicked stays.
 
 The numbers are in the design's units. A millimetre design gives volume in cm³ (1 cm³ is 1000 mm³) and area in mm². An inch design gives in³ and in².
 
@@ -63,8 +65,9 @@ These are the same numbers the AI reads when it measures a part, so you and the 
 
 - **"Its pieces don't touch each other."** The part is more than one piece, for example "2 pieces". Check that this is what you meant: parts in a group that don't touch stay separate pieces when you export them.
 - **"This part is only holes: these are the holes' numbers."** A part made only of holes has nothing solid of its own. Its numbers are the size of the holes, as if they were solid.
-- **"This part has gaps in its surface, so it has no volume."** The part's surface isn't closed, so it has no inside to measure. Its size and surface area still show.
+- **"This part has gaps in its surface, so it has no volume."** The part's surface isn't closed, so it has no inside to measure. Its size and surface area still show. To close the gaps, select the part and click [Repair](../operations/mesh/repair.md) in the Mesh group of the toolbar, then click the part again.
 - **"This part has no solid to measure."** An empty group, or a Variable Sheet, has no shape, so no numbers are shown.
+- **"This part couldn't be measured."** MatterCAD couldn't combine the part's shapes to measure them, usually because one of them is broken. Select it, click [Repair](../operations/mesh/repair.md) in the Mesh group of the toolbar, then click it again.
 
 ## Copying a Number
 
