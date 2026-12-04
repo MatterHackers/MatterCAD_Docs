@@ -81,7 +81,9 @@ The view marks the closest place on each part with a dot, with a line between th
 
 The gap is measured between the parts' surfaces, with holes cut, so it does not depend on where you clicked. It follows the design the same way a part's numbers do, and it is the same answer the AI gets when it measures two parts.
 
-The two parts are the ones your clicks would select. Two clicks on two parts inside the same group measure between those two parts, so you can check that a grouped lid sits on its base; the first click's panel still shows the whole group. Two clicks on the same part, or on a part made by Combine, Subtract or another operation, measure one part, so only the distance between the points shows.
+The two parts are the ones your clicks would select. Two clicks on two parts inside the same group measure between those two parts, so you can check that a grouped lid sits on its base, with any holes the group cuts already cut; the first click's panel still shows the whole group. When one click lands inside a smaller group within that group, the gap is to that whole smaller group.
+
+Two clicks on the same part, or on parts made by Combine, Subtract, Array or another operation, measure one part, so only the distance between the points shows. The same goes for two parts inside a group set to be a hole, or inside a group whose hole still shows uncut in the view.
 
 ### Notes Under the Gap
 
