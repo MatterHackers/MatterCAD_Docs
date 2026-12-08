@@ -13,12 +13,12 @@ To keep a measurement in your design, where it updates as the parts change, use 
 
 ## Starting and Stopping
 
-- Click **Measure** (the ruler) on the toolbar, right after **Arrange All Parts**. It stays pressed while you measure.
-- Or right-click an empty spot of the bed and choose **Measure**.
-- Or type "measure" in the search box and choose **Measure**.
+- Click the ruler button, **Measure**, on the toolbar, right after **Arrange All Parts**. It stays pressed until you stop.
+- Or right-click an empty spot of the bed and choose it from the menu.
+- Or type its name in the search box and pick it from the actions.
 - On a phone, tap **Tools**, then **Measure**.
 
-The Measure bar shows at the top of the 3D view with what to do. To stop, click **Done** on the bar, press **Escape**, or click the **Measure** button again. If Exploded View is on, Measure turns it off first so you measure the parts where they really are.
+A bar shows at the top of the 3D view with what to do. To stop, click **Done** on the bar, press **Escape**, or click the ruler button again. If Exploded View is on, it is turned off first, so you see the parts where they really are.
 
 ## Pointing and Clicking
 
@@ -35,6 +35,8 @@ Dragging still turns the view, so you can turn the part to reach the far side be
 On a touch screen, tap where you want to measure.
 
 ## Point to Point
+
+To measure the distance between two points:
 
 1. Click the first point. A panel beside it shows its **X**, **Y** and **Z**. Z is its height above the bed.
 2. Click the second point. A line is drawn between the two, and the panel shows the **Distance** between them.
