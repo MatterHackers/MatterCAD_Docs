@@ -9,7 +9,7 @@ keywords: measure, ruler, distance, how big, size, dimensions, volume, caliper, 
 
 The **Measure** button measures your parts right in the 3D view: where a corner is, how far apart two points are, and how big a part is. Measuring is only a way of looking. It adds nothing to your design, nothing goes into Undo, and your design isn't marked as changed.
 
-To keep a measurement in your design, where it updates as the parts change, use the [Measure Tool](measure-tool.md) instead.
+To keep a measurement in your design, where it follows the parts as they change, click **Keep** (see [Keeping It in Your Design](#keeping-it-in-your-design)).
 
 ## Starting and Stopping
 
@@ -40,7 +40,7 @@ To measure the distance between two points:
 
 1. Click the first point. A panel beside it shows its **X**, **Y** and **Z**. Z is its height above the bed.
 2. Click the second point. A line is drawn between the two, and the panel shows the **Distance** between them.
-3. The distance is also split into how far it goes along **X**, **Y** and **Z**. Each part is drawn as its own line in the colour of that axis (the same colours as the bed's grid), with its length on it. A part of no length is left out: two corners side by side along X read only the X length.
+3. The distance is also split into how far it goes along **X**, **Y** and **Z**. Each part is drawn as its own line in the colour of that axis (the same colours as the bed's grid), with its length on it when there's room. Every length is always in the panel. A part of no length is left out: two corners side by side along X read only the X length.
 
 A third click starts a new measurement from that point.
 
@@ -94,6 +94,14 @@ Two clicks on the same part, or on parts made by Combine, Subtract, Array or ano
 - **"One of these parts is only holes: this is where its holes are."** A part made only of holes is measured as if its holes were solid, so the gap is to where the holes are.
 - **"One of these parts has no solid to measure a gap to."** An empty group, or a Variable Sheet, has no shape, so there is no gap to show.
 - **"The gap between these parts couldn't be measured."** MatterCAD couldn't combine one of the parts' shapes, usually because one is broken. Click **Done**, select each part, click [Repair](../operations/mesh/repair.md) in the Mesh group of the toolbar, then measure again.
+
+## Keeping It in Your Design
+
+Once you've clicked two points, a **Keep** button shows on the bar. Click it to add the line and its number to your design as a [Measure Tool](measure-tool.md). The bar closes and the new tool is selected. One Undo takes it away again.
+
+A kept line stays on what you clicked. Move a part, change its size, or undo a change, and the line and its number follow. A point on one of an Array's copies follows that copy when you change the Array's spacing or count. Two points on two different parts keep the gap between those parts.
+
+If a part it was on is deleted (or is an Array copy the Array no longer makes), or the corner or edge it was on is gone, the number is replaced by "This measurement lost what it was on: measure again". Undo the change to bring the number back, or delete the tool and click two new points.
 
 ## Copying a Number
 
