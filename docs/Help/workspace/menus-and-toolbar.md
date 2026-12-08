@@ -52,7 +52,7 @@ The toolbar runs across the top of each design tab. When the window is too narro
 
 - **Add to Bed**, **Save** and **Bed** (below). Between **Save** and **Bed**, a **Share** button opens the Share dialog for the design; it is only there while the design is saved in your Cloud Library. See [Sharing](../library/sharing.md).
 - **Undo** and **Redo**. Hover over one to see the step it takes back or does again, for example "Undo - Move". See [Undo and Redo](undo-redo.md).
-- Buttons that work on the selected parts: **Arrange All Parts**, **Lay Flat**, **Rebuild**, **Group**, **Ungroup**, **Convert to Nodes**, **Duplicate** and **Remove**.
+- **Arrange All Parts** and **Measure** (the ruler), which stays pressed while you measure (see [Measuring](measuring.md)). Then buttons that work on the selected parts: **Lay Flat**, **Rebuild**, **Group**, **Ungroup**, **Convert to Nodes**, **Duplicate** and **Remove**.
 - The operation groups: **Transform**, **Placement**, **Round & Offset**, **Deform**, **Image**, **Path**, **Merge**, **Duplication**, **Mesh** and **Constraints**.
 - **My Tools**, the tools you added to the My Tools group, when you have added any. A tool you added to another group, such as **Deform**, shows in that group, after its own buttons. See [Save as Tool](node-graphs.md#save-as-tool).
 - **Tools**, at the end (below).

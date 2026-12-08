@@ -2,21 +2,23 @@
 title: Measuring
 parent: "Workspace"
 nav_order: 26
-description: Measure your parts from the 3D view with the ruler button, without adding anything to the design.
+description: Measure your parts in the 3D view with the Measure button on the toolbar, without adding anything to the design.
 keywords: measure, ruler, distance, how big, size, dimensions, volume, caliper, gap, touching
 ---
 # Measuring
 
-The ruler button measures your parts right in the 3D view: where a corner is, how far apart two points are, and how big a part is. Measuring is only a way of looking. It adds nothing to your design, nothing goes into Undo, and your design isn't marked as changed.
+The **Measure** button measures your parts right in the 3D view: where a corner is, how far apart two points are, and how big a part is. Measuring is only a way of looking. It adds nothing to your design, nothing goes into Undo, and your design isn't marked as changed.
 
 To keep a measurement in your design, where it updates as the parts change, use the [Measure Tool](measure-tool.md) instead.
 
 ## Starting and Stopping
 
-- Click the **ruler** button in the row of round buttons under the cube, at the top right of the 3D view. It stays highlighted while you measure.
+- Click **Measure** (the ruler) on the toolbar, right after **Arrange All Parts**. It stays pressed while you measure.
+- Or right-click an empty spot of the bed and choose **Measure**.
 - Or type "measure" in the search box and choose **Measure**.
+- On a phone, tap **Tools**, then **Measure**.
 
-The Measure bar shows at the top of the 3D view with what to do. To stop, click **Done** on the bar, press **Escape**, or click the ruler button again. If Exploded View is on, the ruler turns it off first so you measure the parts where they really are.
+The Measure bar shows at the top of the 3D view with what to do. To stop, click **Done** on the bar, press **Escape**, or click the **Measure** button again. If Exploded View is on, Measure turns it off first so you measure the parts where they really are.
 
 ## Pointing and Clicking
 

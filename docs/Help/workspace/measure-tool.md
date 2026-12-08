@@ -35,7 +35,7 @@ The Measure Tool lets you measure distances between points in your design. Place
 
 ## Related
 
-- [Measuring](measuring.md) - Measure with the ruler button, without adding anything to the design
+- [Measuring](measuring.md) - Measure with the Measure button on the toolbar, without adding anything to the design
 - [Description](description.md) - Place a Markdown note in the scene
 - [Scale](../operations/transform/scale.md) - Resize objects to exact dimensions
 - [Editing Objects](../getting-started/editing-objects.md) - View and edit object dimensions in the Properties panel

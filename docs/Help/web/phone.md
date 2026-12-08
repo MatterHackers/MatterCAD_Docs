@@ -46,6 +46,7 @@ The grid closes when you tap a shape, the library tile or an empty spot in it. T
 Tap **Tools** to open a list over the 3D view with every operation, each with its icon and its name, under the same group headings the toolbar uses. The operations that sit in no group come first, under **General**, and the tools you added to the toolbar's **My Tools** group come last, under **My Tools**. A tool you added to another group is listed in that group.
 
 - Tap an operation to use it on what you have selected. The list closes.
+- **Measure**, under **General**, starts measuring your parts (see [Measuring](../workspace/measuring.md)). Tap **Done** on the Measure bar to stop.
 - An operation that can't be used on what you have selected is faded, with a line under its name saying what it needs you to select.
 - Drag the list with your finger to scroll it.
 
@@ -69,7 +70,7 @@ Only the buttons that do something for what you selected are shown. If the scree
 
 A phone has no right click. Instead, hold a finger still on a part for about half a second. A ring fills around your finger, then the part's menu opens, with rows big enough for a finger. It is the menu a right click opens on a computer, with **Modify**, **Cut**, **Copy**, **Paste**, **Save As**, **Export** and **Remove** ([The Right-Click Menu](../getting-started/editing-objects.md#the-right-click-menu)).
 
-- Hold a finger on an empty spot of the bed for the bed's menu: **Save**, **Save As**, **Export**, **Cut**, **Copy**, **Paste**, **Arrange All Parts**, **Show All**, **Unlock All** and **Clear Bed** (and **Reload** in MatterCAD on your computer).
+- Hold a finger on an empty spot of the bed for the bed's menu: **Save**, **Save As**, **Export**, **Cut**, **Copy**, **Paste**, **Arrange All Parts**, **Measure**, **Show All**, **Unlock All** and **Clear Bed** (and **Reload** in MatterCAD on your computer).
 - Hold a finger on an item in the library for that item's menu, with **Add to Bed**.
 - A menu too long for the screen scrolls: drag it up or down with your finger.
 

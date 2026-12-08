@@ -92,7 +92,7 @@ Right-click a part to select it and open its menu. On a touch screen, hold a fin
 - **Help Docs** - the help page for this kind of part, when there is one
 - **Remove**
 
-Right-click the empty bed (or hold a finger on it) for **Save**, **Save As**, **Export**, **Reload**, **Cut**, **Copy**, **Paste**, **Arrange All Parts**, **Show All**, **Unlock All** and **Clear Bed**.
+Right-click the empty bed (or hold a finger on it) for **Save**, **Save As**, **Export**, **Reload**, **Cut**, **Copy**, **Paste**, **Arrange All Parts**, **Measure**, **Show All**, **Unlock All** and **Clear Bed**.
 
 ## Tips
 
