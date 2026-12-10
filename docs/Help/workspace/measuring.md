@@ -27,12 +27,25 @@ Move the pointer over a part. MatterCAD lights what a click would pick, and a sm
 - **Corner** - a corner of a part, shown as a dot.
 - **Edge** - a point on a sharp edge, with the whole edge lit.
 - **Surface** - a point on a part's surface.
+- **Hole**, **Cylinder** or **Round** - a hole, a peg or rod, or a rounded edge, with its rims and centre line lit. The label gives its size: **Hole Ø 5 mm** is a 5 mm hole, and a rounded edge shows its radius, **Round R 2 mm**.
 
 Corners and edges are easy to hit: the pointer catches one a few pixels away. Hidden and locked parts are passed over.
 
 Dragging still turns the view, so you can turn the part to reach the far side between clicks. Clicking empty space clears the measurement and leaves the Measure bar open.
 
 On a touch screen, tap where you want to measure.
+
+## Holes and Rounds
+
+Point at the inside wall of a hole, the side of a peg or a rounded edge and click. The panel shows its **Diameter**, **Radius** and **Depth** (for a hole) or **Length**, then the **X**, **Y** and **Z** of its centre.
+
+Click a second hole to read the distance **Center to center**, split into how far it goes along X, Y and Z. When both holes point the same way, it is the distance between their centre lines, so two holes of different depths still read their spacing.
+
+MatterCAD only gives a radius it can prove from the part's facets. On a surface that isn't one round shape, such as a ball, a cone or a scanned part, the click reads the point you clicked and a note under the numbers says why there is no radius. A flat face beside a rounded edge measures as a plain point. A part stretched more one way than another turns its holes into ovals, which have no single radius either.
+
+On a touch screen, just tap the hole; on a big part you may see "Measuring the part..." for a moment first.
+
+Click **Keep** to keep a hole-to-hole measurement in your design. It stays on the holes' centres when the part moves or turns, and reads **Center to center** when selected. If you later stretch the part unevenly, it says the hole is now an oval; undo the stretch and it reads again.
 
 ## Point to Point
 
