@@ -99,7 +99,7 @@ Two clicks on the same part, or on parts made by Combine, Subtract, Array or ano
 
 Once you've clicked two points, a **Keep** button shows on the bar. Click it to add the line and its number to your design as a [Measure Tool](measure-tool.md). The bar closes and the new tool is selected. One Undo takes it away again.
 
-A kept line stays on what you clicked. Move a part, change its size, or undo a change, and the line and its number follow. A point on one of an Array's copies follows that copy when you change the Array's spacing or count. Two points on two different parts keep the gap between those parts.
+A kept line stays on what you clicked. Move a part, change its size, or undo a change, and the line and its number follow. A point on one of an Array's copies follows that copy when you change the Array's spacing or count. Two points on two different parts keep the gap between those parts. Putting the parts in an Align, Translate or other operation, and later clicking **Apply** or **Cancel** on it (or Ungroup), keeps the line on the same parts.
 
 If a part it was on is deleted (or is an Array copy the Array no longer makes), or the corner or edge it was on is gone, the number is replaced by "This measurement lost what it was on: measure again". Undo the change to bring the number back, or delete the tool and click two new points.
 

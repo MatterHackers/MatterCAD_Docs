@@ -19,7 +19,7 @@ The Measure Tool keeps a measurement in your design: a line between two points w
 
 The easiest way to get one is to measure first: click **Measure** on the toolbar, click two points, then click **Keep** on the Measure bar (see [Measuring](measuring.md#keeping-it-in-your-design)).
 
-A Measure Tool made with Keep stays on the parts you clicked. When a part moves or changes size, the line and the distance follow it. A point on one of an Array's copies follows that copy when you change the Array. Two points on two different parts keep the gap between them. If a part it was on is deleted (or is an Array copy the Array no longer makes), or the corner or edge it was on is gone, the distance is replaced by "This measurement lost what it was on: measure again": undo the change, or delete the Measure Tool and measure again.
+A Measure Tool made with Keep stays on the parts you clicked. When a part moves or changes size, the line and the distance follow it. A point on one of an Array's copies follows that copy when you change the Array. Two points on two different parts keep the gap between them. Putting its parts in an operation, then clicking **Apply** or **Cancel** on it, keeps it on the same parts. If a part it was on is deleted (or is an Array copy the Array no longer makes), or the corner or edge it was on is gone, the distance is replaced by "This measurement lost what it was on: measure again": undo the change, or delete the Measure Tool and measure again.
 
 If one of its two parts gets a broken surface, so the gap can't be measured, the line says "Can't measure: broken surface" and the selected tool's panel says what to do: repair the part, then measure again and click **Keep** (see [Measuring](measuring.md#keeping-it-in-your-design)).
 
