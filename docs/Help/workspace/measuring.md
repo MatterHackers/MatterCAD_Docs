@@ -25,7 +25,8 @@ A bar shows at the top of the 3D view with what to do. To stop, click **Done** o
 Move the pointer over a part. MatterCAD lights what a click would pick, and a small label names it:
 
 - **Corner** - a corner of a part, shown as a dot.
-- **Edge** - a point on a sharp edge, with the whole edge lit.
+- **Edge** - a whole sharp edge, lit with its length, such as **Edge 40 mm**. A curved edge that follows a circle shows its radius, **Edge R 5 mm**.
+- **Face** - a flat face, lit with its size, such as **Face 40 × 30 mm**. A face that isn't a rectangle shows its area.
 - **Surface** - a point on a part's surface.
 - **Hole**, **Cylinder** or **Round** - a hole, a peg or rod, or a rounded edge, with its rims and centre line lit. The label gives its size: **Hole Ø 5 mm** is a 5 mm hole, and a rounded edge shows its radius, **Round R 2 mm**.
 
@@ -41,11 +42,26 @@ Point at the inside wall of a hole, the side of a peg or a rounded edge and clic
 
 Click a second hole to read the distance **Center to center**, split into how far it goes along X, Y and Z. When both holes point the same way, it is the distance between their centre lines, so two holes of different depths still read their spacing.
 
-MatterCAD only gives a radius it can prove from the part's facets. On a surface that isn't one round shape, such as a ball, a cone or a scanned part, the click reads the point you clicked and a note under the numbers says why there is no radius. A flat face beside a rounded edge measures as a plain point. A part stretched more one way than another turns its holes into ovals, which have no single radius either.
+MatterCAD only gives a radius it can prove from the part's facets. On a surface that isn't one round shape, such as a ball, a cone or a scanned part, the click reads the point you clicked and a note under the numbers says why there is no radius. A flat face beside a rounded edge reads as a face. A part stretched more one way than another turns its holes into ovals, which have no single radius either.
 
 On a touch screen, just tap the hole; on a big part you may see "Measuring the part..." for a moment first.
 
 Click **Keep** to keep a hole-to-hole measurement in your design. It stays on the holes' centres when the part moves or turns, and reads **Center to center** when selected. If you later stretch the part unevenly, it says the hole is now an oval; undo the stretch and it reads again.
+
+## Faces, Edges and Angles
+
+Click a face or an edge to see its numbers, followed by the X, Y and Z of the point you clicked, so clicking a top reads its height. A face shows its size and **Area** (holes in it left out), and an edge its **Length**. A curved edge shows a radius only when its points prove a circle, so a bend of two pieces shows its length only.
+
+Click two to measure between them:
+
+- Two flat faces that face the same or opposite ways show the **Gap** between them, such as a wall's thickness or a slot's width. So do two parallel straight edges, such as a slot's two rims.
+- Two faces at an angle show the **Angle**, drawn as an arc where they meet. It is the angle inside the part: a 45° chamfer against the top it cuts reads 135°.
+- Two straight edges that meet, or would if they kept going, show the angle between them.
+- A hole and a face its centre line runs along (a hole and the plate's end) show **Center to face**, and a hole and an edge show **Center to edge**.
+- Two things that lie on one another, such as two clicks on one face or the tops of two boxes of the same height, show the distance between the two points you clicked.
+- Anything else shows the **Shortest distance**, and a note under the numbers says so. On a big part it may take a moment to appear.
+
+Click **Keep** to keep any of these. A kept angle's label shows its degrees, and a kept gap follows the faces when the part changes size.
 
 ## Point to Point
 
