@@ -57,7 +57,7 @@ When your first click lands on a part, the panel also shows the whole part's num
 
 The part measured is the one a click there would select: clicking a part inside a group measures the whole group. With several parts selected together, clicking one of them measures just that one.
 
-The size shows at once. A big part's volume, area and pieces can take a moment, and the panel says "Measuring the part..." until they arrive. In the desktop app you can keep working meanwhile. In the browser, a part with many holes can make the page pause until it is measured. Clicking a second point or closing the bar stops the measuring.
+The size shows at once. A big part's volume, area and pieces can take a moment, and the panel says "Measuring the part..." until they arrive. In the desktop app you can keep working meanwhile. In the browser, the page keeps drawing while a part with many holes is measured; on a part with hundreds of holes it can still stop for a moment while the holes are cut out. Clicking a second point or closing the bar stops the measuring.
 
 The numbers follow the design. If the part changes after you click it (Undo, a new size in Properties, an edit by the AI), it is measured again. If it is deleted, its numbers go away and the point you clicked stays.
 
