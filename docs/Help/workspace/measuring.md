@@ -114,9 +114,19 @@ Once you've clicked two points, a **Keep** button shows on the bar. Click it to 
 
 A kept line stays on what you clicked. Move a part, change its size, or undo a change, and the line and its number follow. A point on one of an Array's copies follows that copy when you change the Array's spacing or count. Two points on two different parts keep the gap between those parts. Putting the parts in an Align, Translate or other operation, and later clicking **Apply** or **Cancel** on it (or Ungroup), keeps the line on the same parts.
 
+A kept line also stays on what you see when a part goes into an operation that makes something new from it:
+
+- After [Repair](../operations/mesh/repair.md), the line measures the repaired part.
+- In a Select Child, it measures the part while the Select Child shows it. When it shows another part, the line says it lost what it was on.
+- A hole cut through the part, or an Array of it, keeps the line on the part (on the copy in the part's place).
+- A part **Hold Z to 0** brings down is measured where it now is.
+- A Combine keeps a line between corners that are still corners of the result.
+
+Undo gives back the earlier reading. A line is never moved onto a part you made with Duplicate.
+
 If a part it was on is deleted (or is an Array copy the Array no longer makes), or the corner or edge it was on is gone, the number is replaced by "This measurement lost what it was on: measure again". Undo the change to bring the number back, or delete the tool and click two new points.
 
-If one of the two parts of a kept gap gets a broken surface, so its shape can no longer be made into one solid, the line says "Can't measure: broken surface" instead of an old number, and the selected tool's panel says what to do. Take the broken piece out and the gap comes back. Or select the broken part, click [Repair](../operations/mesh/repair.md) in the Mesh group of the toolbar, then measure the gap again and click **Keep**: the old tool still points at the part as it was before Repair, so delete it.
+If one of the two parts of a kept gap gets a broken surface, so its shape can no longer be made into one solid, the line says "Can't measure: broken surface" instead of an old number, and the selected tool's panel says what to do. Take the broken piece out and the gap comes back. Or select the broken part and click [Repair](../operations/mesh/repair.md) in the Mesh group of the toolbar: the gap reads again.
 
 If you click **Keep** while the AI is changing the design, nothing is kept and a message says so. Measuring stays open with your two points, so click **Keep** again when the AI finishes.
 
