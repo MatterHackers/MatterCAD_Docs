@@ -29,6 +29,7 @@ The path editor in the Properties panel shows the path with its points and their
 - **Delete** removes the selected points
 - **Ctrl + scroll** (⌘ + scroll on Mac) zooms; **Ctrl + drag** (⌘ + drag) pans. **Reset Zoom** (the home button) fits the path again
 - Type an exact position, or a formula such as `=height`, in the **X** and **Y** boxes to place the selected point (see [Points That Follow a Formula](#points-that-follow-a-formula))
+- Click a curve handle and the **X** and **Y** boxes show where the handle itself is. A number typed there moves the handle just as dragging it would: under a **Matched** or **Aligned** point, the handle on the other side follows
 
 The four point buttons set how the selected point's handles behave:
 
@@ -49,6 +50,8 @@ A corner or curve point's **X** and **Y** can each be a formula instead of a num
 2. In the **X** or **Y** box on the editor's toolbar, type a formula starting with `=`, for example `=width` for a [Variable Sheet](../workspace/variable-sheet.md) cell, or `=Base.Width` for another part's setting (see [Object References](../workspace/object-references.md)), and press Enter
 
 The point moves to the formula's value, and moves again whenever the value changes. Each box is separate: one axis can follow a formula while you still drag the point along the other. A dragged point doesn't move along an axis a formula sets. To hand an axis back to dragging, type a plain number in its box.
+
+A curve handle's **X** and **Y** can follow a formula the same way: click the handle and type the formula in its box. The formula moves that handle, and dragging can't move it along that axis.
 
 If a formula names something that isn't there, an orange **!** beside the box says what is wrong.
 
