@@ -23,7 +23,7 @@ AI assistant access is off until you turn it on.
 1. Open **☰ MatterCAD** › **Settings**, click **AI Providers** to open it, and click **Open** beside **AI Assistant Access (MCP)**. You don't need to be signed in. Once access is on, clicking the **AI** item in the status bar opens the same panel.
 2. Turn on **Allow AI assistants to edit designs**.
 
-Outside AI tools connect only to the desktop app, not to MatterCAD on the website.
+Outside AI tools can't connect to MatterCAD in the browser. There, use the **AI** tab instead.
 
 <!-- AUTO_IMAGE: type=shot id=gs-ai-access-panel -->
 ![The AI Assistant Access (MCP) panel with Allow AI assistants to edit designs turned on, the Address and Port rows, the AI can save and export to folder, and the Copy buttons for Claude Code, Codex and Claude Desktop](https://matterhackers.github.io/MatterCAD_Docs/assets/gs-ai-access-panel.png)
@@ -133,7 +133,7 @@ Once connected, the AI can:
 - **Overwrite a file your design didn't come from.** The AI can save a design back to the file it was opened from, the same as pressing Save. It can't save it over any other file. The one exception is export: it can replace a file inside the AI folder when it asks to overwrite, and it never writes outside that folder.
 - **Run code.** The AI builds designs only from MatterCAD's own shapes and operations.
 - **Work while MatterCAD is closed.** MatterCAD must be open, with access turned on.
-- **Work in the browser version.** AI assistant access is only in the desktop app.
+- **Work in the browser.** Outside AI tools can't connect to MatterCAD in a browser; use the **AI** tab there.
 
 ## Which Design the AI Works On
 

@@ -31,11 +31,11 @@ The editor on the website is MatterCAD itself: the same shapes, operations, Prop
 ## AI
 
 - The **AI** tab goes through the website and never uses AI keys of your own.
-- Outside AI tools such as Claude Code, Codex and Claude Desktop connect only to MatterCAD on your computer, not to the website's editor ([Using AI Assistants](../getting-started/ai-assistants.md)).
+- Outside AI tools such as Claude Code, Codex and Claude Desktop can't connect to MatterCAD in the browser. Use the **AI** tab there ([Using AI Assistants](../getting-started/ai-assistants.md)).
 
 ## Variable Sheets
 
-A sheet's **importdata()** can't read a file or a web address in a browser. Instead of a value, the cell shows: "Error: importdata cannot read files or web addresses in the browser. To import data, open this design in the MatterCAD desktop app." See [importdata](../workspace/expression-functions.md#importdata).
+A sheet's **importdata()** can't read a file or a web address in a browser. Instead of a value, the cell shows: "Error: importdata cannot read files or web addresses in the browser. Copy the values from your file and paste them into the sheet instead." See [importdata](../workspace/expression-functions.md#importdata).
 
 ## Keyboard
 

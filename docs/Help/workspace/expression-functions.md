@@ -241,7 +241,7 @@ Notes:
 - **Use forward slashes in local paths.** A backslash starts an escape sequence inside a quoted argument, so write `"C:/Parts/sizes.csv"` rather than `"C:\Parts\sizes.csv"`.
 - **Results are cached for the session.** The same URL or path is fetched once. To pick up a source that has changed, use **Refresh Imported Data** on the sheet editor's File menu - see [Editing a Variable Sheet](sheet-editing.md#refresh-imported-data).
 - **A failure comes back as text** beginning with `Error:`, so a broken link shows in the cell instead of breaking the design.
-- **`importdata` needs MatterCAD on your computer.** In a browser it can read neither a file nor a web address, and the cell shows "Error: importdata cannot read files or web addresses in the browser. To import data, open this design in the MatterCAD desktop app."
+- **`importdata` can't read in a browser.** There it can read neither a file nor a web address, and the cell shows "Error: importdata cannot read files or web addresses in the browser. Copy the values from your file and paste them into the sheet instead."
 
 ### Designs From Someone Else Ask First
 
