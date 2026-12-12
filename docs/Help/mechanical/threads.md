@@ -29,7 +29,7 @@ Threads makes a threaded rod with the standard ISO 60 degree thread profile, sta
 
 ### Attributes
 
-- **Diameter** - The outer diameter of the threads, in mm (default 10; the slider runs 1 to 100, which is also the most it takes)
+- **Diameter** - The outer diameter of the threads, in mm (default 10; the slider runs 1 to 100, and you can type up to 1000, wide enough for a jar lid)
 - **Pitch** - The distance from one thread to the next, in mm (default 2; the slider runs 0.5 to 100, which is also the most it takes). A smaller pitch makes finer threads. Most of the slider's length is given to small pitches, so the common ones of a few mm are easy to pick
 - **Thread Scale** - The width of the threads as a ratio of the pitch (default 1; the slider runs 0.1 to 1, and you can type down to 0)
 - **Rotations** - How many times the thread goes around (default 10)

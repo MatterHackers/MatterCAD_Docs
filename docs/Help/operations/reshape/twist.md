@@ -40,7 +40,7 @@ A run that falls back as it goes up unwinds: that band of the part turns the oth
   - **Angle** (default) - Specify the total twist angle in degrees (default 45; 3 to 360)
   - **Distance** - Specify the twist as a distance along the circumference, in mm (default 10)
 - **Slices** - Number of horizontal cuts added for smooth twisting, spaced evenly up the part (default 5; the slider runs 0 to 50). More slices give a smoother twist
-- **Minimum Sides** - The least number of sides the part should have around the twist axis (0 to 20). A coarse shape such as a cube has no geometry around its perimeter to carry the rotation, so its flat faces facet instead of curving; this adds vertical cuts through the twist axis so those faces can follow the twist. 0 (the default) leaves the part alone
+- **Minimum Sides** - The least number of sides the part should have around the twist axis (the slider runs 0 to 20, and you can type up to 360). A coarse shape such as a cube has no geometry around its perimeter to carry the rotation, so its flat faces facet instead of curving; this adds vertical cuts through the twist axis so those faces can follow the twist. 0 (the default) leaves the part alone
 - **Twist Right** - On by default: the twist turns right (clockwise). Turn it off to twist left (counterclockwise)
 - **Prefered Radius** - Read-only: the radius the part itself reports, or the one implied by its shape, which is what a twist distance is measured around (Distance mode only)
 - **Edit Radius** - Turn off the reported radius so you can set your own (Distance mode only, and only when the part reports one)

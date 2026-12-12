@@ -22,7 +22,7 @@ Pinch tapers a part from front to back. The front (the side nearest you in the F
 
 ## Parameters
 
-- **Back Ratio** - The width of the back as a percentage of its original width (default 50; 0 to 300). 100 leaves the part unchanged, below 100 narrows the back (0 squeezes it to a line), above 100 flares it wider
+- **Back Ratio** - The width of the back as a percentage of its original width (default 50; the slider runs 0 to 300, and you can type up to 1000). 100 leaves the part unchanged, below 100 narrows the back (0 squeezes it to a line), above 100 flares it wider
 
 ## Tips
 

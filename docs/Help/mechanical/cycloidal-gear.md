@@ -52,7 +52,7 @@ These have to match between the disc and the ring:
 ### Disc only
 
 - **Center Bore Diameter** - The bore in the middle of the disc, which carries the eccentric bearing. 0 for no bore. It is bounded by the valleys between the lobes -- a bore wider than that leaves nothing to extrude
-- **Output Hole Count** - How many output pin holes the disc has (default 6, up to 24). These are what the slow output motion is taken out through. 0 for none
+- **Output Hole Count** - How many output pin holes the disc has (default 6; the slider runs 0 to 24, and you can type up to 360). These are what the slow output motion is taken out through. 0 for none
 - **Output Hole Circle Diameter** - The diameter of the circle the output pin holes are spaced around
 - **Output Pin Diameter** - The diameter of the output pins that run in those holes
 

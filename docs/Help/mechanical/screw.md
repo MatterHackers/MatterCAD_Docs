@@ -90,7 +90,7 @@ These are the panel's **Tip** and **Geometry** sections.
 
 
 - **Tip Type** - **Flat** (the threads are cut off square at the end), **Chamfered** (the last turn of thread tapers in so the screw starts easily in a hole -- the default), or **Dog Point** (an unthreaded pilot on the end that lines the screw up before the threads engage). Not shown when Use As Hole is on
-- **Sides** - The number of segments around the screw (default 40; the slider runs 8 to 120). Raise it for a smoother model, lower it for a faster one
+- **Sides** - The number of segments around the screw (default 40; the slider runs 8 to 120, and you can type up to 360). Raise it for a smoother model, lower it for a faster one
 
 ## Tips
 

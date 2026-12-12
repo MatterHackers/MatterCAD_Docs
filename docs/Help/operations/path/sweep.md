@@ -43,7 +43,7 @@ A Sweep with no colour of its own takes the profile's colour, so sweeping a red 
 
 ## Parameters
 
-- **Rail Segments** - How many straight steps each span of the rail is broken into (default 20, range 2-100). More segments make a smoother tube and a heavier mesh
+- **Rail Segments** - How many straight steps each span of the rail is broken into (default 20; the slider runs 2 to 100, and you can type up to 1000). More segments make a smoother tube and a heavier mesh
 - **Cap Ends** - Close the two ends of the sweep (default on). Hidden when the rail is closed, because a closed rail has no ends to cap
 - **Scale** - A small graph that sets the size of the profile as the sweep advances. Up the graph is position along the rail in percent (0 at the start, 100 at the end); across it is the size in percent, so 100 leaves the profile exactly as drawn. Draw it sloping down and the tube tapers
 - **Twist** - The same kind of graph for rotation of the profile about the rail, in degrees. Positive twists one way, negative the other. Hidden when the rail is closed: a closed rail has no start and end for the twist to run between, and forcing the whole difference onto the closing segment folds the surface through itself
