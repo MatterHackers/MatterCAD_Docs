@@ -1,0 +1,24 @@
+{
+  "scene": "silhouette.mcx",
+  "kind": "part-panel",
+  "style": "part-card",
+  "camera": {
+    "start": "fit-selection",
+    "look_down_degrees": 35.0,
+    "turn_degrees": 30.0,
+    "fill": 0.85
+  },
+  "steps": [
+    {
+      "select": "Silhouette"
+    }
+  ],
+  "crop": [
+    "view-around-selection",
+    "properties-panel"
+  ],
+  "alt": "A Silhouette selected: the flat outline seen from above of a ball standing on a block, a rectangle with the ball's round outline merged into it where it overhangs, beside its Properties panel",
+  "replaces": {
+    "needed": "Silhouette applied to a solid"
+  }
+}

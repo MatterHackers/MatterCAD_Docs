@@ -314,6 +314,9 @@
     "select-paths": {
       "choice": "a"
     },
+    "silhouette": {
+      "choice": "a"
+    },
     "slice-to-path": {
       "choice": "b"
     },

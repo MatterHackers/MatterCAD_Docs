@@ -11,6 +11,9 @@ keywords: outline from above, footprint, top view, shadow, projection, plan view
 
 Silhouette makes the **outline of a part seen from straight above**: a flat 2D path of everything you would see looking down on it. Use it to make a pocket a part can drop into, a footprint to cut or emboss, or a base shaped exactly like the part.
 
+<!-- AUTO_IMAGE: type=shot id=silhouette -->
+![A Silhouette selected: the flat outline seen from above of a ball standing on a block, a rectangle with the ball's round outline merged into it where it overhangs, beside its Properties panel](https://matterhackers.github.io/MatterCAD_Docs/assets/silhouette.png)
+
 Unlike [Slice to Path](slice-to-path.md), which takes the outline at one height, Silhouette takes the widest outline at every height at once. A ball gives a circle as wide as the ball. A part sunk past its widest point still gives an outline it can drop through.
 
 Nothing is removed from the source. The solid goes in and an outline comes out; the original is kept underneath and hidden, and the outline follows it when the part changes.
