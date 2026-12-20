@@ -14,7 +14,7 @@ Silhouette makes the **outline of a part seen from straight above**: a flat 2D p
 <!-- AUTO_IMAGE: type=shot id=silhouette -->
 ![A Silhouette selected: the flat outline seen from above of a ball standing on a block, a rectangle with the ball's round outline merged into it where it overhangs, beside its Properties panel](https://matterhackers.github.io/MatterCAD_Docs/assets/silhouette.png)
 
-Unlike [Slice to Path](slice-to-path.md), which takes the outline at one height, Silhouette takes the widest outline at every height at once. A ball gives a circle as wide as the ball. A part sunk past its widest point still gives an outline it can drop through.
+Unlike [Slice to Path](slice-to-path.md), which takes the outline at one height, Silhouette looks at the whole part from above, so it gets the outline of its widest parts, whatever height they are at. A ball gives a circle as wide as the ball's middle, not the small circle you would get slicing near its top. That is why a pocket made from a Silhouette always lets its part drop in: even when the part sits so deep in the pocket that its widest point is below the top edge, the opening is as wide as that widest point.
 
 Nothing is removed from the source. The solid goes in and an outline comes out; the original is kept underneath and hidden, and the outline follows it when the part changes.
 
@@ -24,13 +24,14 @@ Nothing is removed from the source. The solid goes in and an outline comes out; 
 2. Click **Silhouette** in the Deform group of the toolbar
 3. Apply a path operation to the result -- [Linear Extrude](../path/linear-extrude.md) gives it height again, as a straight-sided block of the part's outline
 
-The outline lies flat at the bottom of the Silhouette, on its own zero. Turning or tilting the part before Silhouette changes the outline: a cylinder standing up gives a circle, the same cylinder lying on its side gives a rectangle.
+The outline lies flat at the bottom of the Silhouette: at height zero of the Silhouette itself, wherever you move it. Turning or tilting the part before Silhouette changes the outline: a cylinder standing up gives a circle, the same cylinder lying on its side gives a rectangle.
 
 ## What Counts as Seen
 
 - **Holes** show only where you can see through the part from above. A washer gives a ring. A hole drilled in from the side, which you cannot see from above, leaves no hole in the outline
 - **Several parts** give one outline of all of them together. Parts that overlap from above merge into one shape; parts apart stay separate shapes
-- Silhouette works on **solids**. A path or a picture has no solid to look at, so Silhouette asks for a solid instead. Extrude a path first if you want its outline
+- **Hole parts** beside solids are left out, since a loose hole cuts nothing until it is grouped. A Hole selected on its own is outlined, so you can take the outline of a hole shape too
+- Silhouette works on **solids**. A path or a picture has no solid to look at, so Silhouette asks for a solid instead. Extrude a path first if you want its outline; turn a picture into a solid with [Image Converter](../image/image-converter.md), or with [Image to Path](../image/image-to-path.md) and then Linear Extrude
 
 ## In a Node Graph
 
