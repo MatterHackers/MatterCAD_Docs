@@ -33,3 +33,4 @@ Reshape operations deform and modify the geometry of your objects, allowing you 
 - [Twist](twist.md) - Rotate an object progressively along its height
 - [Plane Cut](plane-cut.md) - Slice an object with a flat construction plane
 - [Slice to Path](slice-to-path.md) - Make a cross section: the outline of a solid where a plane crosses it, as a 2D path
+- [Silhouette](silhouette.md) - The outline of a solid seen from straight above, as a 2D path
