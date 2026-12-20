@@ -1,6 +1,6 @@
 ---
 title: Node Graphs
-articleKey: GeometryNodesObject3D, SetColorObject3D, SetTextureObject3D, RemoveTextureObject3D, PartInfoObject3D, TransformPartObject3D, PositionObject3D, CompareObject3D, InsideBoxObject3D, SeparateXyzObject3D, CombineXyzObject3D, CombineTransformObject3D, SeparateTransformObject3D, MathObject3D, MapRangeObject3D, VectorMathObject3D, BooleanMathObject3D, SwitchObject3D, TransparencyMaskObject3D, IntensityMaskObject3D, ColorMaskObject3D, PaletteObject3D, ResizeImageObject3D, AnalyzePictureObject3D, TraceMaskObject3D, MaskFromFieldObject3D, PixelInfoObject3D, TimeObject3D, LineCopiesObject3D, CircleCopiesObject3D, CircleAxisObject3D, StepCopiesObject3D, TransformOfObject3D, CurveCopiesObject3D, AdjustCopiesObject3D, PlaceOnCopiesObject3D, ArrowHandleObject3D, DialHandleObject3D, RadiusHandleObject3D, PointHandleObject3D, ChipHandleObject3D
+articleKey: GeometryNodesObject3D, SetColorObject3D, SetTextureObject3D, RemoveTextureObject3D, PartInfoObject3D, TransformPartObject3D, PositionObject3D, CompareObject3D, InsideBoxObject3D, SeparateXyzObject3D, CombineXyzObject3D, CombineTransformObject3D, SeparateTransformObject3D, MathObject3D, MapRangeObject3D, VectorMathObject3D, BooleanMathObject3D, SwitchObject3D, TransparencyMaskObject3D, IntensityMaskObject3D, ColorMaskObject3D, PaletteObject3D, ResizeImageObject3D, AnalyzePictureObject3D, TraceMaskObject3D, MaskFromFieldObject3D, PixelInfoObject3D, TimeObject3D, LineCopiesObject3D, CircleCopiesObject3D, CircleAxisObject3D, StepCopiesObject3D, TransformOfObject3D, CurveCopiesObject3D, AdjustCopiesObject3D, PlaceOnCopiesObject3D, ArrowHandleObject3D, DialHandleObject3D, RadiusHandleObject3D, PointHandleObject3D, ChipHandleObject3D, SplitIntoTilesObject3D, MessageObject3D
 parent: "Workspace"
 nav_order: 18
 description: Build a part by wiring nodes together in a graph instead of stacking operations in the tree.
@@ -41,7 +41,7 @@ Scroll the mouse wheel to zoom, and drag with the right or middle mouse button t
 
 ## Add and Delete Nodes
 
-- Press **Shift+A**, or right-click on empty space, to open the **Add Node** menu at the pointer. It lists **Shapes**, **2D Shapes**, **Image** (Image, Resize Image, Transparency Mask, Intensity Mask, Color Mask, Palette, Mask From Field, Pixel Info, Analyze Picture and Trace Mask), **Operations** (sorted into the toolbar's groups - **Transform**, **Placement**, **Round & Offset**, **Deform**, **Image**, **Path**, **Merge**, **Duplication** and **Mesh** - with **Set Color**, **Set Texture** and **Remove Texture**, which are in no group, directly under Operations), **Math** (Separate XYZ, Combine XYZ, Combine Transform, Separate Transform, Math, Map Range, Vector Math, Boolean Math and Time), **Copies** (Line Copies, Circle Copies, Circle Axis, Step Copies, Transform Of, Curve Copies, Adjust Copies and Place on Copies), **Handles** (Arrow Handle, Dial Handle, Radius Handle, Point Handle and Chip Handle), **Sheet**, **Selection** (Position, Compare and Inside Box), **Flow** (Switch and For Each), **My Tools** (the tools you saved that are on your toolbar or your Favorites bar) and **Examples** (the tools that come with MatterCAD, even one you added to the toolbar); type to search. In the editor's **Add** menu each toolbar group is a submenu of Operations, so Linear Extrude is at **Add > Operations > Path**; the Shift+A menu shows the groups as headings inside Operations. Typing still finds any node by its name, whatever group it is in. The node you pick lands at the pointer, unwired and selected. If a node is selected and the new one can take its result, the new node goes in after it instead - to its right, wired to it and to whatever it fed - so picking Linear Extrude with a Circle selected gives *Circle -> Linear Extrude -> Output*.
+- Press **Shift+A**, or right-click on empty space, to open the **Add Node** menu at the pointer. It lists **Shapes**, **2D Shapes**, **Image** (Image, Resize Image, Transparency Mask, Intensity Mask, Color Mask, Palette, Mask From Field, Pixel Info, Analyze Picture and Trace Mask), **Operations** (sorted into the toolbar's groups - **Transform**, **Placement**, **Round & Offset**, **Deform**, **Image**, **Path**, **Merge**, **Duplication** and **Mesh** - with **Set Color**, **Set Texture** and **Remove Texture**, which are in no group, directly under Operations), **Math** (Separate XYZ, Combine XYZ, Combine Transform, Separate Transform, Math, Map Range, Vector Math, Boolean Math and Time), **Copies** (Line Copies, Circle Copies, Circle Axis, Step Copies, Transform Of, Curve Copies, Adjust Copies and Place on Copies), **Handles** (Arrow Handle, Dial Handle, Radius Handle, Point Handle and Chip Handle), **Sheet**, **Selection** (Position, Compare and Inside Box), **Flow** (Switch, For Each, Split Into Tiles and Message), **My Tools** (the tools you saved that are on your toolbar or your Favorites bar) and **Examples** (the tools that come with MatterCAD, even one you added to the toolbar); type to search. In the editor's **Add** menu each toolbar group is a submenu of Operations, so Linear Extrude is at **Add > Operations > Path**; the Shift+A menu shows the groups as headings inside Operations. Typing still finds any node by its name, whatever group it is in. The node you pick lands at the pointer, unwired and selected. If a node is selected and the new one can take its result, the new node goes in after it instead - to its right, wired to it and to whatever it fed - so picking Linear Extrude with a Circle selected gives *Circle -> Linear Extrude -> Output*.
 - Drag a noodle from a socket and let go on empty space to open the Add Node menu there. It lists only the nodes that can take that noodle, and the one you pick lands wired to it.
 - With a graph shown, the toolbar's operation buttons add a node to the graph you are looking at.
 - Drag an object from the scene tree onto the editor to move it into the graph, or drag an item from the Library to add a copy.
@@ -169,6 +169,18 @@ Wire a list into a For Each's **Count** and it runs once per item. Each run read
 
 A run whose colours are all unticked masks nothing, so that item makes no part.
 
+### Split a Plate into Tiles
+
+A **Split Into Tiles** (Add Node > Flow) cuts a plate of equal cells into the fewest tiles that each fit your printer's bed, cutting only on the lines between cells. It makes no part of its own: wire its **Tiles** into a For Each's **Count** and the For Each builds one tile per run.
+
+- Set the plate with **Cells Across**, **Cells Deep** and **Cell Size**, and any extra plate round the outside with **Margin Left**, **Margin Right**, **Margin Front** and **Margin Back**.
+- Set the bed with **Bed Width** and **Bed Depth** (or wire in your printer's bed) and **Edge Clearance**, the space to keep clear at each edge of the bed.
+- **Gap** is the space between tiles when they are laid out side by side.
+
+Each run reads its tile through Input parameters of the same names: **Column** and **Row** (from 0, left to right and front to back), **StartAcross** and **StartDeep** (its first cell each way), **CellsAcross** and **CellsDeep**, **X**, **Y**, **Width** and **Depth** (where it sits in the whole plate, margins included), its own **MarginLeft**, **MarginRight**, **MarginFront** and **MarginBack** (the plate's margin at the plate's edge, 0 at a seam), **PlaceX** and **PlaceY** (spread apart by Gap, to lay the tiles out), **Turned** (whether it fits the bed only turned a quarter) and **Tiles** (how many there are). The node also gives **Count**, **Tiles Across** and **Tiles Deep**.
+
+If the bed is too small for even one cell, Tiles is empty, so the For Each makes nothing, and the node's card says how big a bed would hold one.
+
 ### Example: Colour Layers (Nodes)
 
 **Colour Layers (Nodes)** (Add Node > Examples, or **Included > Tools** in the Library) turns a colour picture into a stack of layers, one per colour, for printing with a filament change at each layer.
@@ -179,6 +191,12 @@ A run whose colours are all unticked masks nothing, so that item makes no part.
 4. **Create Base** puts a base under the layers: set its **Base Height** and **Base Type** (Rectangle, Circle or Outline, grown by **Expand**).
 
 Each layer covers its own colours and every colour above it, so it sits on solid plastic, and starts where the layer below ends.
+
+## Tell the User with a Message
+
+A **Message** (Add Node > Flow) lets a graph say something in plain words. Type the words into its **Text** and set **Show** to when they should appear: a formula such as `=Input.Across > 6`, or a yes or no wired in. Text can be a formula too, so it can name numbers.
+
+While Show is on, the words appear as a line under the graph in the Properties panel, and inside a For Each a message reaches the panel from every run. A message is not an error: the graph still builds what it builds.
 
 ## Trace a Picture with Masks
 
