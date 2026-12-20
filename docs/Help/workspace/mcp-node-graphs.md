@@ -89,6 +89,12 @@ block's Width. Both levels remain editable in the Node Designer.
   title the row shows and `section` to put it under a heading; rows that
   name the same section are grouped. Object slots take `geometry`, `paths`
   or `copies`, omit the value and take no `displayName` or `section`.
+- A `geometry` or `paths` slot can say what a tool made from the graph takes
+  for it. `"takesSeveral":true` lets the user select one or more parts and
+  puts them all in that slot; `false` asks for exactly one. `accepts` lists
+  the kinds it takes, any of `geometry`, `paths` and `image`. Leave either
+  out and MatterCAD works it out from what the slot is wired into, as the
+  slot's settings on the Input card show.
 - A successful batch is one undo step. A refused step rolls the batch back.
   Check the reply for build failures and verify dimensions after each change.
 
