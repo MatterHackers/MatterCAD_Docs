@@ -361,7 +361,9 @@ Right-click the object and choose **Save as Tool** to keep a copy you can use in
 
 The tools that come with MatterCAD, such as **Hold Z to 0**, are in the Library under **Included > Tools**, and can go on the toolbar the same way.
 
-Each use adds an independent copy, so changing one never changes the others. The tools you saved that are on your toolbar or your Favorites bar also appear under **My Tools** in the Add Node menu; the tools that come with MatterCAD are under **Examples** there.
+To use a tool without putting it on the toolbar, select a part, then right-click the tool in the Library and choose **Add to Bed**, or click **Apply** on its picture. With nothing selected, or a selection the tool can't use, **Add to Bed** places the tool's own design instead.
+
+Each use adds an independent copy, so changing one never changes the others. The tools you saved on your computer that are on your toolbar or your Favorites bar also appear under **My Tools** in the Add Node menu. A tool kept in your online library isn't in that menu yet; add it from the Library instead. The tools that come with MatterCAD are under **Examples** there.
 
 ## Graphs Inside Graphs
 
